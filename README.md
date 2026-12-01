@@ -45,11 +45,11 @@ sarcasm detection with a fine-tuned BERT model, as an [API](https://github.com/r
 ## 🛠️ recently worked on
 
 <!-- recent:start -->
+- **[job-tracker](https://github.com/rupanjana15/job-tracker)** · *updated 1 Dec 2026*
+- **[portfolio](https://github.com/rupanjana15/portfolio)**: a little visual resume because reading a document can be boring <3 · *JavaScript · updated 30 Nov 2026*
 - **[doodle-derby](https://github.com/rupanjana15/doodle-derby)** · *JavaScript · updated 29 Nov 2026*
 - **[money-tracker](https://github.com/rupanjana15/money-tracker)**: to track my money , goals and calories? everything in one which i would like to update and keep myself in check with everyday · *TypeScript · updated 27 Nov 2026*
 - **[developer-journey](https://github.com/rupanjana15/developer-journey)**: to keep myself accountable and to anyone lurking, you can know where i am at · *TypeScript · updated 26 Nov 2026*
-- **[pack-pal](https://github.com/rupanjana15/pack-pal)**: track your little cute packing journey · *TypeScript · updated 25 Nov 2026*
-- **[job-application-tracker](https://github.com/rupanjana15/job-application-tracker)**: so many jobs to apply but how to keep up with them? · *TypeScript · updated 24 Nov 2026*
 <!-- recent:end -->
 
 ## 🧰 tools i use
@@ -69,4 +69,4 @@ sarcasm detection with a fine-tuned BERT model, as an [API](https://github.com/r
   <img src="https://img.shields.io/badge/Claude_Code-1f1f1f?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code" />
 </p>
 
-<p align="center">🐈 this readme updates itself every morning. <!-- updated:start -->last change: 30 Nov 2026.<!-- updated:end --></p>
+<p align="center">🐈 this readme updates itself every morning. <!-- updated:start -->last change: 1 Dec 2026.<!-- updated:end --></p>
